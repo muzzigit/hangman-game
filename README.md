@@ -17,4 +17,5 @@ python hangman_game.py
 
 ### Java
 javac HangmanGame.java
+
 java HangmanGame
